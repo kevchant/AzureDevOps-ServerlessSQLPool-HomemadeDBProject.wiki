@@ -6,6 +6,6 @@ It is based on a blog post I wrote called '[Homemade serverless SQL Pool Databas
 
 This is a state-based solution which works with Azure Synapse serverless SQL Pools. 
 
-My intention is to build on this over time with any important information or significant links. For example, one thing I want to point out is that the quickest way to work with this [repository](https://github.com/kevchant/AzDo-ServerlessSQLPool-HomemadeDBProject) in GitHub is to [fork the repo](https://bit.ly/3M5Wvnk).
+My intention is to build on this over time with any important information or significant links. For example, one thing I want to point out is that the quickest way to work with this [repository](https://github.com/kevchant/AzureDevOps-ServerlessSQLPool-HomemadeDBProject) in GitHub is to [fork the repo](https://bit.ly/3M5Wvnk).
 
 In the meantime, feel free to checkout my blog posts relating to both [Azure Synapse Analytics](https://www.kevinrchant.com/category/business-intelligence-analytics/azure-synapse-analytics/) and [Azure DevOps](https://www.kevinrchant.com/category/cloud/azure/azure-devops/).
